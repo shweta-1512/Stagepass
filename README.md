@@ -1,6 +1,6 @@
 # Stagepass - Event Booking & Management System
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://stagepass-byshweta.vercel.app/)
+[![Launch Live Application](https://img.shields.io/badge/LAUNCH_LIVE_APPLICATION-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://stagepass-byshweta.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Source_Code-black?style=for-the-badge)](https://github.com/shweta-1512/Stagepass)
 
 ## Technology Stack
@@ -121,6 +121,10 @@ Live Application: https://stagepass-byshweta.vercel.app/
 
 ## Application Screenshots
 
+<details>
+<summary>View Application Screenshots</summary>
+
+
 ### Event Discovery
 
 ![Events](screenshots/live/events.png)
@@ -148,6 +152,9 @@ Live Application: https://stagepass-byshweta.vercel.app/
 ### Customer Support
 
 ![Support](screenshots/live/admin-support.png)
+
+
+</details>
 
 ## Developer
 
