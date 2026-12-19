@@ -121,47 +121,62 @@ Live Application: https://stagepass-byshweta.vercel.app/
 
 ## Application Screenshots
 
-### Public Pages
+<details>
+<summary><b>Public Pages</b></summary>
 
 | Explore Events | Saved Events |
 |---|---|
-| ![Explore Events](screenshots/live/events.png) | ![Saved Events](screenshots/live/saved-events.png) |
+| ![Events](screenshots/live/events.png) | ![Saved](screenshots/live/saved-events.png) |
 
 | About Stagepass | Contact Us |
 |---|---|
 | ![About](screenshots/live/about.png) | ![Contact](screenshots/live/contact.png) |
 
-### Authentication
+</details>
+
+<details>
+<summary><b>Authentication</b></summary>
 
 ![Login](screenshots/live/login.png)
 
-### User Account & Booking
+</details>
+
+<details>
+<summary><b>User Account & Booking</b></summary>
 
 | Account Overview | My Bookings |
 |---|---|
-| ![Account Overview](screenshots/live/account-overview.png) | ![My Bookings](screenshots/live/my-bookings.png) |
+| ![Account](screenshots/live/account-overview.png) | ![Bookings](screenshots/live/my-bookings.png) |
 
 | Booking History | Test Payments |
 |---|---|
-| ![Booking History](screenshots/live/booking-history.png) | ![Test Payments](screenshots/live/payments.png) |
+| ![History](screenshots/live/booking-history.png) | ![Payments](screenshots/live/payments.png) |
 
-### Admin Management
+</details>
+
+<details>
+<summary><b>Admin Management</b></summary>
 
 ![Admin Dashboard](screenshots/live/admin-dashboard.png)
 
 | Manage Events | All Bookings |
 |---|---|
-| ![Manage Events](screenshots/live/admin-events.png) | ![All Bookings](screenshots/live/admin-bookings.png) |
+| ![Events](screenshots/live/admin-events.png) | ![Bookings](screenshots/live/admin-bookings.png) |
 
 | Registered Users | Support Inbox |
 |---|---|
-| ![Registered Users](screenshots/live/admin-users.png) | ![Support Inbox](screenshots/live/admin-support.png) |
+| ![Users](screenshots/live/admin-users.png) | ![Support](screenshots/live/admin-support.png) |
 
-### Automated Email Notifications
+</details>
 
-| Welcome Email | Password Reset Code | Password Reset Successful |
+<details>
+<summary><b>Automated Email Notifications</b></summary>
+
+| Welcome Email | Password Reset Code | Reset Successful |
 |---|---|---|
 | <img src="screenshots/live/email-welcome.png" width="240"> | <img src="screenshots/live/email-reset-code.png" width="240"> | <img src="screenshots/live/email-reset-success.png" width="240"> |
+
+</details>
 
 ---
 
