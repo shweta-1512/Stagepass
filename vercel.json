@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "django",
+  "regions": ["sin1"],
+  "buildCommand": "npm ci --no-audit --no-fund && npm run build && python vercel_setup.py"
+}

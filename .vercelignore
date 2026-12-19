@@ -1,0 +1,12 @@
+.env
+.env.*
+.localkey
+.venv
+.mail
+.vercel
+node_modules
+screenshots
+*.sqlite3
+**/__pycache__
+**/*.pyc
+collected

@@ -1,0 +1,13 @@
+**
+!core/
+!core/**/*.py
+!core/*.py
+!frontend/
+!frontend/*.jsx
+!frontend/*.html
+!static/
+!static/style.css
+!manage.py
+!seed.py
+!requirements.txt
+!package*.json

@@ -1,0 +1,60 @@
+__pycache__/
+node_modules/
+.env
+.venv/
+static/app.js*
+*.sqlite3
+.localkey
+
+collected/
+
+.mail/
+.env.*
+!.env.example
+
+.vercel/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.sqlite3
+*.log
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Deployment
+.vercel/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+
+# Local secrets and email data
+.localkey
+.mail/
+collected/
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+
