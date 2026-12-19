@@ -121,40 +121,49 @@ Live Application: https://stagepass-byshweta.vercel.app/
 
 ## Application Screenshots
 
-<details>
-<summary>View Application Screenshots</summary>
+### Public Pages
 
+| Explore Events | Saved Events |
+|---|---|
+| ![Explore Events](screenshots/live/events.png) | ![Saved Events](screenshots/live/saved-events.png) |
 
-### Event Discovery
+| About Stagepass | Contact Us |
+|---|---|
+| ![About](screenshots/live/about.png) | ![Contact](screenshots/live/contact.png) |
 
-![Events](screenshots/live/events.png)
-
-### User Authentication
+### Authentication
 
 ![Login](screenshots/live/login.png)
 
-### User Account
+### User Account & Booking
 
-![Account](screenshots/live/account-overview.png)
+| Account Overview | My Bookings |
+|---|---|
+| ![Account Overview](screenshots/live/account-overview.png) | ![My Bookings](screenshots/live/my-bookings.png) |
 
-### Booking Management
+| Booking History | Test Payments |
+|---|---|
+| ![Booking History](screenshots/live/booking-history.png) | ![Test Payments](screenshots/live/payments.png) |
 
-![Bookings](screenshots/live/my-bookings.png)
+### Admin Management
 
-### Admin Dashboard
+![Admin Dashboard](screenshots/live/admin-dashboard.png)
 
-![Dashboard](screenshots/live/admin-dashboard.png)
+| Manage Events | All Bookings |
+|---|---|
+| ![Manage Events](screenshots/live/admin-events.png) | ![All Bookings](screenshots/live/admin-bookings.png) |
 
-### Event Management
+| Registered Users | Support Inbox |
+|---|---|
+| ![Registered Users](screenshots/live/admin-users.png) | ![Support Inbox](screenshots/live/admin-support.png) |
 
-![Events](screenshots/live/admin-events.png)
+### Automated Email Notifications
 
-### Customer Support
+| Welcome Email | Password Reset Code | Password Reset Successful |
+|---|---|---|
+| <img src="screenshots/live/email-welcome.png" width="240"> | <img src="screenshots/live/email-reset-code.png" width="240"> | <img src="screenshots/live/email-reset-success.png" width="240"> |
 
-![Support](screenshots/live/admin-support.png)
-
-
-</details>
+---
 
 ## Developer
 
